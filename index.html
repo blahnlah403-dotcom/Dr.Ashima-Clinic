@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindSpace | Psychological Consultation Booking</title>
+    <style>
+        /* Modern & Calming Color Palette */
+        :root {
+            --primary-color: #4a7c59; /* Calming sage green */
+            --secondary-color: #68809a; /* Soft slate blue */
+            --dark-color: #2c3e50; /* Deep navy for text */
+            --light-color: #f4f7f6; /* Off-white background */
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--light-color);
+            color: var(--dark-color);
+            line-height: 1.6;
+        }
+
+        /* Header / Navigation */
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            padding: 20px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        .contact-top a {
+            color: var(--secondary-color);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        .intro-text {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .intro-text h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+            color: var(--dark-color);
+        }
+
+        .intro-text p {
+            color: #666;
+        }
+
+        /* Form Styling */
+        .booking-card {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 16px;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group input:focus {
+            outline: none;
+            border-color: var(--primary-color);
+        }
+
+        .submit-btn {
+            width: 100%;
+            background-color: var(--primary-color);
+            color: var(--white);
+            border: none;
+            padding: 14px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .submit-btn:hover {
+            background-color: #3b6347;
+        }
+
+        /* Footer Section */
+        footer {
+            background-color: var(--dark-color);
+            color: var(--white);
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 60px;
+        }
+
+        footer p {
+            margin-bottom: 10px;
+            font-size: 14px;
+            opacity: 0.8;
+        }
+
+        footer .phone-link {
+            color: #5dade2;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            .booking-card {
+                padding: 20px;
+            }
+            header {
+                flex-direction: column;
+                gap: 10px;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">🧠 MindSpace Clinic</div>
+        <div class="contact-top">
+            Call Us: <a href="tel:7087771339">7087771339</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="intro-text">
+            <h1>Book Your Consultation</h1>
+            <p>Take the first step towards mental well-being. Fill out the quick form below to request an appointment.</p>
+        </div>
+
+        <section class="booking-card">
+            <form action="#" method="POST" onsubmit="alert('Thank you! Your appointment request has been submitted.'); return false;">
+                
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="John Doe" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="johndoe@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="date">Select Date for Appointment</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+
+                <button type="submit" class="submit-btn">Request Appointment</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 MindSpace Psychological Clinic. All rights reserved.</p>
+        <p>Need urgent help? Contact us directly at: <a class="phone-link" href="tel:7087771339">7087771339</a></p>
+    </footer>
+
+</body>
+</html>
